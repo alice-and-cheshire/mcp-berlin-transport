@@ -1,0 +1,86 @@
+{
+ "departures": [
+  {
+   "tripId": "cancelled-trip",
+   "stop": {
+    "type": "stop",
+    "id": "900100003",
+    "name": "S+U Alexanderplatz Bhf (Berlin)",
+    "location": {
+     "type": "location",
+     "id": "900100003",
+     "latitude": 52.521508,
+     "longitude": 13.411267
+    },
+    "products": {
+     "suburban": true,
+     "subway": true,
+     "tram": false,
+     "bus": false,
+     "ferry": false,
+     "express": false,
+     "regional": true
+    },
+    "ids": {
+     "ifopt": "de:11000:900100003"
+    }
+   },
+   "when": null,
+   "plannedWhen": "2026-11-29T19:57:00+01:00",
+   "delay": null,
+   "platform": null,
+   "plannedPlatform": "3",
+   "prognosisType": "prognosed",
+   "direction": "S Mahlsdorf Bhf (Berlin)",
+   "provenance": null,
+   "line": {
+    "type": "line",
+    "id": "de-vbb-11000000-s-bahn-s5-s5-ei",
+    "fahrtNr": "30153",
+    "name": "S5",
+    "public": true,
+    "adminCode": "DBS---",
+    "productName": "S",
+    "mode": "train",
+    "product": "suburban",
+    "operator": {
+     "type": "operator",
+     "id": "s-bahn-berlin-gmbh",
+     "name": "S-Bahn Berlin GmbH"
+    }
+   },
+   "remarks": [],
+   "origin": null,
+   "destination": {
+    "type": "stop",
+    "id": "900176001",
+    "name": "S Mahlsdorf Bhf (Berlin)",
+    "location": {
+     "type": "location",
+     "id": "900176001",
+     "latitude": 52.512043,
+     "longitude": 13.610693
+    },
+    "products": {
+     "suburban": true,
+     "subway": false,
+     "tram": false,
+     "bus": true,
+     "ferry": false,
+     "express": false,
+     "regional": true
+    },
+    "ids": {
+     "ifopt": "de:11000:900176001"
+    }
+   },
+   "currentTripPosition": {
+    "type": "location",
+    "latitude": 52.523063,
+    "longitude": 13.404031
+   },
+   "cancelled": true
+  }
+ ],
+ "realtimeDataUpdatedAt": 1795978538
+}

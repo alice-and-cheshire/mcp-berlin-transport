@@ -1,0 +1,7 @@
+# build output
+/mcp-berlin-transport
+/bin/
+/dist/
+*.test
+*.out
+.env

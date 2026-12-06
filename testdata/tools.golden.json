@@ -1,0 +1,169 @@
+[
+  {
+    "annotations": {
+      "idempotentHint": false,
+      "readOnlyHint": true
+    },
+    "description": "Общественный транспорт Берлина (BVG/VBB, реальное время): action=departures — ближайшие отправления с остановок у дома («когда электричка?» → mode=suburban, «когда автобус 245?» → line=245); action=journey — как доехать (to — куда). Называй линию, направление и через сколько минут; задержки и отмены — если есть.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "description": "departures — ближайшие отправления; journey — как доехать (нужен to).",
+          "type": "string"
+        },
+        "at": {
+          "description": "journey: выехать в «HH:MM» (сегодня или ближайшее такое); пусто — сейчас.",
+          "type": "string"
+        },
+        "from": {
+          "description": "journey: откуда, если не из дома.",
+          "type": "string"
+        },
+        "line": {
+          "description": "departures: только эта линия (S41, U2, M10, 245).",
+          "type": "string"
+        },
+        "minutes": {
+          "description": "departures: на сколько минут вперёд смотреть (по умолчанию 30, максимум 120).",
+          "type": "integer"
+        },
+        "mode": {
+          "description": "Вид транспорта: suburban (S-Bahn, «электричка»), subway (U-Bahn, «метро»), tram (трамвай), bus (автобус), regional (RE/RB, региональный поезд), ferry. Пусто — всё.",
+          "type": "string"
+        },
+        "stop": {
+          "description": "departures: с какой остановки, если не от дома (название).",
+          "type": "string"
+        },
+        "to": {
+          "description": "journey: куда — остановка, адрес или место (Alexanderplatz, Tierpark, Friedrichstraße 100).",
+          "type": "string"
+        }
+      },
+      "required": [
+        "action"
+      ],
+      "type": "object"
+    },
+    "name": "transport",
+    "outputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "departures": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "at": {
+                "type": "string"
+              },
+              "cancelled": {
+                "type": "boolean"
+              },
+              "delay_min": {
+                "type": "integer"
+              },
+              "direction": {
+                "type": "string"
+              },
+              "in_min": {
+                "type": "integer"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "line": {
+                "type": "string"
+              },
+              "platform": {
+                "type": "string"
+              },
+              "stop": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "line",
+              "kind",
+              "direction",
+              "stop",
+              "in_min",
+              "at"
+            ],
+            "type": "object"
+          },
+          "type": [
+            "null",
+            "array"
+          ]
+        },
+        "error": {
+          "type": "string"
+        },
+        "from": {
+          "type": "string"
+        },
+        "journeys": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "arrive": {
+                "type": "string"
+              },
+              "cancelled": {
+                "type": "boolean"
+              },
+              "depart": {
+                "type": "string"
+              },
+              "in_min": {
+                "type": "integer"
+              },
+              "minutes": {
+                "type": "integer"
+              },
+              "steps": {
+                "items": {
+                  "type": "string"
+                },
+                "type": [
+                  "null",
+                  "array"
+                ]
+              },
+              "transfers": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "depart",
+              "in_min",
+              "arrive",
+              "minutes",
+              "transfers",
+              "steps"
+            ],
+            "type": "object"
+          },
+          "type": [
+            "null",
+            "array"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    }
+  }
+]

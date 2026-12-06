@@ -1,0 +1,359 @@
+{
+	"earlierRef": "3|OB|MT#14#14164#14164#14196#14196#0#0#165#14156#1#0#10#0#0#-2147483648#1#2|PDH#15605cc6442947c3784910c15a70f433|RD#29112026|RT#195610|US#1|RS#INIT",
+	"laterRef": "3|OF|MT#14#14174#14174#14206#14206#0#0#165#14165#2#0#10#0#0#-2147483648#1#2|PDH#15605cc6442947c3784910c15a70f433|RD#29112026|RT#195610|US#1|RS#INIT",
+	"journeys": [
+		{
+			"type": "journey",
+			"legs": [
+				{
+					"origin": {
+						"type": "location",
+						"id": null,
+						"latitude": 52.5219,
+						"longitude": 13.4132,
+						"address": "Start"
+					},
+					"destination": {
+						"type": "stop",
+						"id": "900100003",
+						"name": "S+U Alexanderplatz Bhf (Berlin)",
+						"location": {
+							"type": "location",
+							"id": "900100003",
+							"latitude": 52.521508,
+							"longitude": 13.411267
+						},
+						"products": {
+							"suburban": true,
+							"subway": true,
+							"tram": false,
+							"bus": false,
+							"ferry": false,
+							"express": false,
+							"regional": true
+						},
+						"ids": {
+							"ifopt": "de:11000:900100003"
+						}
+					},
+					"departure": "2026-11-29T20:04:00+01:00",
+					"plannedDeparture": "2026-11-29T20:04:00+01:00",
+					"departureDelay": null,
+					"arrival": "2026-11-29T20:07:00+01:00",
+					"plannedArrival": "2026-11-29T20:07:00+01:00",
+					"arrivalDelay": null,
+					"public": true,
+					"walking": true,
+					"distance": 247
+				},
+				{
+					"origin": {
+						"type": "stop",
+						"id": "900100003",
+						"name": "S+U Alexanderplatz Bhf (Berlin)",
+						"location": {
+							"type": "location",
+							"id": "900100003",
+							"latitude": 52.521508,
+							"longitude": 13.411267
+						},
+						"products": {
+							"suburban": true,
+							"subway": true,
+							"tram": false,
+							"bus": false,
+							"ferry": false,
+							"express": false,
+							"regional": true
+						},
+						"ids": {
+							"ifopt": "de:11000:900100003"
+						}
+					},
+					"destination": {
+						"type": "stop",
+						"id": "900161002",
+						"name": "U Tierpark (Berlin)",
+						"location": {
+							"type": "location",
+							"id": "900161002",
+							"latitude": 52.497237,
+							"longitude": 13.523624
+						},
+						"products": {
+							"suburban": false,
+							"subway": true,
+							"tram": true,
+							"bus": true,
+							"ferry": false,
+							"express": false,
+							"regional": false
+						},
+						"ids": {
+							"ifopt": "de:11000:900161002"
+						}
+					},
+					"departure": "2026-11-29T20:07:00+01:00",
+					"plannedDeparture": "2026-11-29T20:07:00+01:00",
+					"departureDelay": 0,
+					"arrival": "2026-11-29T20:22:00+01:00",
+					"plannedArrival": "2026-11-29T20:22:00+01:00",
+					"arrivalDelay": 0,
+					"reachable": true,
+					"tripId": "1|72826|12|86|29112026",
+					"line": {
+						"type": "line",
+						"id": "de-vbb-11000000-u-bahn-u5",
+						"fahrtNr": "15866",
+						"name": "U5",
+						"public": true,
+						"adminCode": "BVU---",
+						"productName": "U",
+						"mode": "train",
+						"product": "subway",
+						"operator": {
+							"type": "operator",
+							"id": "berliner-verkehrsbetriebe",
+							"name": "Berliner Verkehrsbetriebe"
+						}
+					},
+					"direction": "Hönow",
+					"arrivalPlatform": "2",
+					"plannedArrivalPlatform": "2",
+					"arrivalPrognosisType": "prognosed",
+					"departurePlatform": "2 (U5)",
+					"plannedDeparturePlatform": "2 (U5)",
+					"departurePrognosisType": "prognosed",
+					"cycle": {
+						"min": 600,
+						"max": 600,
+						"nr": 13
+					}
+				},
+				{
+					"origin": {
+						"type": "stop",
+						"id": "900161002",
+						"name": "U Tierpark (Berlin)",
+						"location": {
+							"type": "location",
+							"id": "900161002",
+							"latitude": 52.497237,
+							"longitude": 13.523624
+						},
+						"products": {
+							"suburban": false,
+							"subway": true,
+							"tram": true,
+							"bus": true,
+							"ferry": false,
+							"express": false,
+							"regional": false
+						},
+						"ids": {
+							"ifopt": "de:11000:900161002"
+						}
+					},
+					"destination": {
+						"type": "location",
+						"id": "980138230",
+						"latitude": 52.501552,
+						"longitude": 13.531264,
+						"name": "Tierpark Berlin, Am Tierpark 125, 10319 Berlin-Friedrichsfelde",
+						"poi": true
+					},
+					"departure": "2026-11-29T20:22:00+01:00",
+					"plannedDeparture": "2026-11-29T20:22:00+01:00",
+					"departureDelay": 0,
+					"arrival": "2026-11-29T20:36:00+01:00",
+					"plannedArrival": "2026-11-29T20:36:00+01:00",
+					"arrivalDelay": 0,
+					"public": true,
+					"walking": true,
+					"distance": 991
+				}
+			],
+			"refreshToken": "¶HKI¶G@F$A=2@O=Start@X=13413200@Y=52521900@a=128@$A=1@O=S+U Alexanderplatz Bhf (Berlin)@L=900100003@a=128@$202611292004$202611292007$$$1$$$$$$§T$A=1@O=S+U Alexanderplatz Bhf (Berlin)@L=900100003@a=128@$A=1@O=U Tierpark (Berlin)@L=900161002@a=128@$202611292007$202611292022$      U5$$1$$$$$$§G@F$A=1@O=U Tierpark (Berlin)@L=900161002@a=128@$A=4@O=Tierpark Berlin, Am Tierpark 125, 10319 Berlin-Friedrichsfelde@X=13531264@Y=52501552@L=980138230@a=128@$202611292022$202611292036$$$1$$$$$$¶GP¶ft@0@2000@120@0@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@0@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tf@$f@$f@$f@$f@$f@$§¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#33#AM2#0#RT#7#¶KRCC¶#VE#1#",
+			"cycle": {
+				"min": 600
+			}
+		},
+		{
+			"type": "journey",
+			"legs": [
+				{
+					"origin": {
+						"type": "location",
+						"id": null,
+						"latitude": 52.5219,
+						"longitude": 13.4132,
+						"address": "Start"
+					},
+					"destination": {
+						"type": "stop",
+						"id": "900100003",
+						"name": "S+U Alexanderplatz Bhf (Berlin)",
+						"location": {
+							"type": "location",
+							"id": "900100003",
+							"latitude": 52.521508,
+							"longitude": 13.411267
+						},
+						"products": {
+							"suburban": true,
+							"subway": true,
+							"tram": false,
+							"bus": false,
+							"ferry": false,
+							"express": false,
+							"regional": true
+						},
+						"ids": {
+							"ifopt": "de:11000:900100003"
+						}
+					},
+					"departure": "2026-11-29T20:14:00+01:00",
+					"plannedDeparture": "2026-11-29T20:14:00+01:00",
+					"departureDelay": null,
+					"arrival": "2026-11-29T20:17:00+01:00",
+					"plannedArrival": "2026-11-29T20:17:00+01:00",
+					"arrivalDelay": null,
+					"public": true,
+					"walking": true,
+					"distance": 247
+				},
+				{
+					"origin": {
+						"type": "stop",
+						"id": "900100003",
+						"name": "S+U Alexanderplatz Bhf (Berlin)",
+						"location": {
+							"type": "location",
+							"id": "900100003",
+							"latitude": 52.521508,
+							"longitude": 13.411267
+						},
+						"products": {
+							"suburban": true,
+							"subway": true,
+							"tram": false,
+							"bus": false,
+							"ferry": false,
+							"express": false,
+							"regional": true
+						},
+						"ids": {
+							"ifopt": "de:11000:900100003"
+						}
+					},
+					"destination": {
+						"type": "stop",
+						"id": "900161002",
+						"name": "U Tierpark (Berlin)",
+						"location": {
+							"type": "location",
+							"id": "900161002",
+							"latitude": 52.497237,
+							"longitude": 13.523624
+						},
+						"products": {
+							"suburban": false,
+							"subway": true,
+							"tram": true,
+							"bus": true,
+							"ferry": false,
+							"express": false,
+							"regional": false
+						},
+						"ids": {
+							"ifopt": "de:11000:900161002"
+						}
+					},
+					"departure": "2026-11-29T20:17:00+01:00",
+					"plannedDeparture": "2026-11-29T20:17:00+01:00",
+					"departureDelay": null,
+					"arrival": "2026-11-29T20:32:00+01:00",
+					"plannedArrival": "2026-11-29T20:32:00+01:00",
+					"arrivalDelay": null,
+					"reachable": true,
+					"tripId": "1|72826|13|86|29112026",
+					"line": {
+						"type": "line",
+						"id": "de-vbb-11000000-u-bahn-u5",
+						"fahrtNr": "15867",
+						"name": "U5",
+						"public": true,
+						"adminCode": "BVU---",
+						"productName": "U",
+						"mode": "train",
+						"product": "subway",
+						"operator": {
+							"type": "operator",
+							"id": "berliner-verkehrsbetriebe",
+							"name": "Berliner Verkehrsbetriebe"
+						}
+					},
+					"direction": "Hönow",
+					"arrivalPlatform": "2",
+					"plannedArrivalPlatform": "2",
+					"arrivalPrognosisType": "prognosed",
+					"departurePlatform": "2 (U5)",
+					"plannedDeparturePlatform": "2 (U5)",
+					"departurePrognosisType": "prognosed",
+					"cycle": {
+						"min": 600,
+						"max": 600,
+						"nr": 13
+					}
+				},
+				{
+					"origin": {
+						"type": "stop",
+						"id": "900161002",
+						"name": "U Tierpark (Berlin)",
+						"location": {
+							"type": "location",
+							"id": "900161002",
+							"latitude": 52.497237,
+							"longitude": 13.523624
+						},
+						"products": {
+							"suburban": false,
+							"subway": true,
+							"tram": true,
+							"bus": true,
+							"ferry": false,
+							"express": false,
+							"regional": false
+						},
+						"ids": {
+							"ifopt": "de:11000:900161002"
+						}
+					},
+					"destination": {
+						"type": "location",
+						"id": "980138230",
+						"latitude": 52.501552,
+						"longitude": 13.531264,
+						"name": "Tierpark Berlin, Am Tierpark 125, 10319 Berlin-Friedrichsfelde",
+						"poi": true
+					},
+					"departure": "2026-11-29T20:32:00+01:00",
+					"plannedDeparture": "2026-11-29T20:32:00+01:00",
+					"departureDelay": null,
+					"arrival": "2026-11-29T20:46:00+01:00",
+					"plannedArrival": "2026-11-29T20:46:00+01:00",
+					"arrivalDelay": null,
+					"public": true,
+					"walking": true,
+					"distance": 991
+				}
+			],
+			"refreshToken": "¶HKI¶G@F$A=2@O=Start@X=13413200@Y=52521900@a=128@$A=1@O=S+U Alexanderplatz Bhf (Berlin)@L=900100003@a=128@$202611292014$202611292017$$$1$$$$$$§T$A=1@O=S+U Alexanderplatz Bhf (Berlin)@L=900100003@a=128@$A=1@O=U Tierpark (Berlin)@L=900161002@a=128@$202611292017$202611292032$      U5$$1$$$$$$§G@F$A=1@O=U Tierpark (Berlin)@L=900161002@a=128@$A=4@O=Tierpark Berlin, Am Tierpark 125, 10319 Berlin-Friedrichsfelde@X=13531264@Y=52501552@L=980138230@a=128@$202611292032$202611292046$$$1$$$$$$¶GP¶ft@0@2000@120@0@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@0@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tf@$f@$f@$f@$f@$f@$§¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#33#AM2#0#RT#7#¶KRCC¶#VE#1#",
+			"cycle": {
+				"min": 600
+			}
+		}
+	],
+	"realtimeDataUpdatedAt": 1795978538
+}

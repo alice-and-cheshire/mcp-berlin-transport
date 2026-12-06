@@ -1,0 +1,955 @@
+{
+	"departures": [
+		{
+			"tripId": "1|70883|55|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T19:53:00+01:00",
+			"plannedWhen": "2026-11-29T19:56:00+01:00",
+			"delay": -180,
+			"platform": "Pos. 11",
+			"plannedPlatform": "Pos. 11",
+			"prognosisType": "prognosed",
+			"direction": "U Turmstr.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m5",
+				"fahrtNr": "34453",
+				"name": "M5",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900003104",
+				"name": "U Turmstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900003104",
+					"latitude": 52.52594,
+					"longitude": 13.341421
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900003104"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.521274,
+				"longitude": 13.407231
+			}
+		},
+		{
+			"tripId": "1|70284|28|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T19:56:00+01:00",
+			"plannedWhen": "2026-11-29T19:57:00+01:00",
+			"delay": -60,
+			"platform": "Pos. 11",
+			"plannedPlatform": "Pos. 11",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "33495",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900100002",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900100002",
+					"latitude": 52.522605,
+					"longitude": 13.402359
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.521949,
+				"longitude": 13.414378
+			}
+		},
+		{
+			"tripId": "1|71268|55|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T19:59:00+01:00",
+			"plannedWhen": "2026-11-29T20:01:00+01:00",
+			"delay": -120,
+			"platform": "Pos. 11",
+			"plannedPlatform": "Pos. 11",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m6",
+				"fahrtNr": "35119",
+				"name": "M6",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900100002",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900100002",
+					"latitude": 52.522605,
+					"longitude": 13.402359
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.524816,
+				"longitude": 13.420778
+			}
+		},
+		{
+			"tripId": "1|70965|52|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T20:01:00+01:00",
+			"plannedWhen": "2026-11-29T20:00:00+01:00",
+			"delay": 60,
+			"platform": "Pos. 12",
+			"plannedPlatform": "Pos. 12",
+			"prognosisType": "prognosed",
+			"direction": "Hohenschönhausen, Zingster Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m5",
+				"fahrtNr": "34072",
+				"name": "M5",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900151003",
+				"name": "Zingster Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900151003",
+					"latitude": 52.57236,
+					"longitude": 13.495164
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900151003"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.52185,
+				"longitude": 13.402494
+			}
+		},
+		{
+			"tripId": "1|70431|27|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T20:01:00+01:00",
+			"plannedWhen": "2026-11-29T20:01:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 12",
+			"plannedPlatform": "Pos. 12",
+			"prognosisType": "prognosed",
+			"direction": "Hohenschönhausen, Zingster Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "32733",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900151003",
+				"name": "Zingster Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900151003",
+					"latitude": 52.57236,
+					"longitude": 13.495164
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900151003"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.52185,
+				"longitude": 13.402494
+			}
+		},
+		{
+			"tripId": "1|70257|28|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T20:04:00+01:00",
+			"plannedWhen": "2026-11-29T20:03:00+01:00",
+			"delay": 60,
+			"platform": "Pos. 11",
+			"plannedPlatform": "Pos. 11",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "33754",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900100002",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900100002",
+					"latitude": 52.522605,
+					"longitude": 13.402359
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.536601,
+				"longitude": 13.433516
+			}
+		},
+		{
+			"tripId": "1|71319|58|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T20:05:00+01:00",
+			"plannedWhen": "2026-11-29T20:05:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 12",
+			"plannedPlatform": "Pos. 12",
+			"prognosisType": "prognosed",
+			"direction": "Hellersdorf, Riesaer Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m6",
+				"fahrtNr": "34968",
+				"name": "M6",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900175013",
+				"name": "Riesaer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900175013",
+					"latitude": 52.529401,
+					"longitude": 13.624186
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900175013"
+				}
+			}
+		},
+		{
+			"tripId": "1|70883|56|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T20:07:00+01:00",
+			"plannedWhen": "2026-11-29T20:06:00+01:00",
+			"delay": 60,
+			"platform": "Pos. 11",
+			"plannedPlatform": "Pos. 11",
+			"prognosisType": "prognosed",
+			"direction": "U Turmstr.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m5",
+				"fahrtNr": "34454",
+				"name": "M5",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900003104",
+				"name": "U Turmstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900003104",
+					"latitude": 52.52594,
+					"longitude": 13.341421
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900003104"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.527126,
+				"longitude": 13.450281
+			}
+		},
+		{
+			"tripId": "1|70375|30|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T20:07:00+01:00",
+			"plannedWhen": "2026-11-29T20:07:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 12",
+			"plannedPlatform": "Pos. 12",
+			"prognosisType": "prognosed",
+			"direction": "Falkenberg",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "33001",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900152007",
+				"name": "Falkenberg (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900152007",
+					"latitude": 52.570212,
+					"longitude": 13.526815
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900152007"
+				}
+			}
+		},
+		{
+			"tripId": "1|70283|29|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T20:11:00+01:00",
+			"plannedWhen": "2026-11-29T20:10:00+01:00",
+			"delay": 60,
+			"platform": "Pos. 11",
+			"plannedPlatform": "Pos. 11",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "33496",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900100002",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900100002",
+					"latitude": 52.522605,
+					"longitude": 13.402359
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.549501,
+				"longitude": 13.456402
+			}
+		},
+		{
+			"tripId": "1|70965|53|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T20:11:00+01:00",
+			"plannedWhen": "2026-11-29T20:10:00+01:00",
+			"delay": 60,
+			"platform": "Pos. 12",
+			"plannedPlatform": "Pos. 12",
+			"prognosisType": "prognosed",
+			"direction": "Hohenschönhausen, Zingster Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m5",
+				"fahrtNr": "34073",
+				"name": "M5",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900151003",
+				"name": "Zingster Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900151003",
+					"latitude": 52.57236,
+					"longitude": 13.495164
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900151003"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.526524,
+				"longitude": 13.369638
+			}
+		},
+		{
+			"tripId": "1|71268|56|86|29112026",
+			"stop": {
+				"type": "stop",
+				"id": "900100005",
+				"name": "U Alexanderplatz (Berlin) [Tram]",
+				"location": {
+					"type": "location",
+					"id": "900100005",
+					"latitude": 52.522083,
+					"longitude": 13.414593
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100005"
+				}
+			},
+			"when": "2026-11-29T20:11:00+01:00",
+			"plannedWhen": "2026-11-29T20:11:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 11",
+			"plannedPlatform": "Pos. 11",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m6",
+				"fahrtNr": "35120",
+				"name": "M6",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "900100002",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900100002",
+					"latitude": 52.522605,
+					"longitude": 13.402359
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.529365,
+				"longitude": 13.459611
+			}
+		}
+	],
+	"realtimeDataUpdatedAt": 1795978538
+}
